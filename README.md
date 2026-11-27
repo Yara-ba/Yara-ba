@@ -1,4 +1,4 @@
-![Space Journey](./IMG_0104_github.gif)
+![Space Journey](./IMG_0104.GIF)
 </ح
 
 # Hi, I'm Yara Bafaraj! 👋
