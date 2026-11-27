@@ -1,16 +1,15 @@
-## Hi there 👋
+# Hi, I'm Yara Bafaraj! 👋
+Software Engineer Student
+### ✨ A Little About Me 
+I'm a student exploring the world of software development and discovering my interests in technology, and I enjoy designing interfaces and exploring how websites and applications are built. 
+I'm excited to keep learning, experimenting, and growing as a developer.
 
-<!--
-**Yara-ba/Yara-ba** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### 🌱 Currently Learning
+- Full-Stack Development
+- Git & GitHub
+-  UI design skills
 
-Here are some ideas to get you started:
+### 🎯 My Goals
+- Build my first complete project
+- Turn creative ideas into real applications
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
