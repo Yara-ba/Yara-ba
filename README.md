@@ -1,6 +1,4 @@
-<p align=“center”>
-  <img src=“IMG_0104_github.gif” width=“100%”>
-</p>
+![Space Journey](./IMG_0104_github.gif)
 </ح
 
 # Hi, I'm Yara Bafaraj! 👋
