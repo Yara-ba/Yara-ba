@@ -1,3 +1,9 @@
+<p align=“center”>
+
+  <img src=“IMG_0104_github.gif” width=“100%”>
+
+</p>
+
 # Hi, I'm Yara Bafaraj! 👋
 Software Engineer Student
 ### ✨ A Little About Me 
