@@ -1,7 +1,5 @@
 <p align=“center”>
-
   <img src=“IMG_0104_github.gif” width=“100%”>
-
 </p>
 </ح
 
